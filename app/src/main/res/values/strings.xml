@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Birthday Card App</string>
+
+    <string name="create_card_title">Создать открытку</string>
+    <string name="enter_name_hint">Введите ваше имя</string>
+    <string name="select_birthday">Выберите дату рождения:</string>
+    <string name="create_card_button">Создать открытку</string>
+    <string name="name_required">Введите имя</string>
+
+    <string name="happy_birthday">С днём рождения!</string>
+    <string name="congratulations">Поздравляем с днём рождения!</string>
+    <string name="anniversary">С юбилеем!</string>
+
+    <string name="age_template_single">Возраст: %d год</string>
+    <string name="age_template_few">Возраст: %d года</string>
+    <string name="age_template_many">Возраст: %d лет</string>
+
+    <string name="back_button">Назад</string>
+</resources>
